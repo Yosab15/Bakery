@@ -1,0 +1,412 @@
+/* static thing */
+.contaner{
+    width: 80%;
+    margin: auto;
+  
+}
+.contaner2{
+    width: 80%;
+   padding: 0px;
+    margin: auto;
+  
+}
+.contaner3{
+    width: 80%;
+   padding: 0px;
+    margin: auto;
+  
+}
+.contaner4{
+    width: 80%;
+   padding: 0px;
+    margin: auto;
+  
+}
+
+.clear{
+    clear: both;
+}
+*{
+    box-sizing: border-box;}
+
+/* body */
+body {
+    margin: 0;
+
+}
+/* home start */
+.home {
+    background: url(../images/drew-coffman-1872.jpg);
+    background-size: cover;
+    background-position: center center;
+    height: 100vh;
+
+  
+}
+/* buttons */
+.home button{
+    padding: 15px 30px;
+    border-radius: 5px;
+    font-size: 16px;
+   
+}
+.tan {
+    background-color: tan;
+    border: none;
+}
+.button2{
+    color: #fff !important;
+    background-color: inherit !important;
+   border: #fff solid 2px;
+}
+.home h1{
+    font-family: 'Alegreya', serif;
+    font-size: 58px;
+}
+.home p{
+    font-family: 'Alegreya Sans', sans-serif;
+    font-size: 22px;
+}
+/* home_contant*/
+.home_contant{
+    color: white;
+    text-align: center;
+    padding-top: 90px;
+    
+}
+/* nav */
+/* .home .nav{
+   background-color: brown;
+} */
+.nav{
+    padding: 20px 120px;
+ 
+}
+.nav_title li{
+    padding: 0;
+}
+.nav_title li{
+    list-style: none;
+ 
+}
+.nav_title a{
+    color: white;
+    text-decoration: none;
+    float: left;
+    padding: 15px 15px;
+}
+.nav .nav_img{
+width: 40%;
+float: left;
+
+}
+.nav .nav_img img{
+    width: 40%;
+}
+.nav .nav_title{
+    width: 40%;
+float: right;
+}
+/* home end */
+/* how start */
+.how{
+    /* background-color: aqua; */
+    padding: 60px 0;
+
+
+}
+.how_img{
+    /* background-color: blue; */
+    display: inline-block;
+    width: 40%;
+    
+   
+
+}
+.how_img img{
+    width: 100%;
+    height: 60vh;
+}
+.how_contant{
+    /* background-color: yellow; */
+    display: inline-block;
+    width: 50%;
+    padding-left: 50px;
+    padding-top: 30px;
+    vertical-align:top
+    
+}
+   
+    .how_contant p{
+       
+        font-family: 'Alegreya Sans', sans-serif;
+        font-size: 22px;
+    }
+    .how_contant h1{
+        font-family: 'Alegreya', serif;
+       
+    }
+   .how_contant li{
+        list-style: none;
+     
+    }
+    .how_contant li img{
+        width: 40px;
+    
+    }
+    /* end how */
+    /* start Location */
+    .loction{
+        /* background-color: aqua; */
+        width:100% ;
+        height: 70vh;
+        padding: 60px 0px
+    
+    }
+    .loction .loction_img{
+        /* background-color: blue; */
+        display: inline-block;
+        width: 45%;
+      vertical-align: top;
+      padding-right: 0px;
+    }
+    .loction_img img{
+        width: 100%;
+       
+    }
+    .loction .loction_title{
+    /* background-color: yellow; */
+    display: inline-block;
+    width: 50%;
+    padding-left: 0px;
+    padding-right: 70px;
+
+    }
+    .loction_title h1{
+        font-family: 'Alegreya', serif;
+        font-size: 58px;
+        
+      
+    }
+    .loction_title p{
+        font-family: 'Alegreya Sans', sans-serif;
+        font-size: 18px;
+    }
+    /* end Location */
+    /* start Baking */
+    .Baking{
+        /* background-color: blue; */
+        text-align: center;
+    }
+    .baking_title{
+        text-align: center;
+    }
+    .baking_title h1{
+        font-family: 'Alegreya', serif;
+        font-size: 58px;
+        color:black;
+    }
+    .Baking p{
+        font-family: 'Alegreya Sans', sans-serif;
+        font-size: 18px;
+        color: black;
+    }
+     .Baking h4{
+        font-family: 'Alegreya ', sans-serif;
+        font-size: 18px;
+        color: black;}
+    
+    .Baking .baking_card1{
+        /* background-color:coral; */
+        text-align: center;
+        width: 33.3%;
+        float: left;
+        padding: 20px;
+    }
+    .baking_card1 img{
+        width: 100%;
+    }
+    .Baking .baking_card2{
+        /* background-color:coral; */
+        text-align: center;
+        width: 33.3%;
+        float: left;
+        padding: 20px;
+    }
+    .baking_card2 img{
+        width: 100%;
+    }
+    .Baking .baking_card3{
+        /* background-color:coral; */
+        text-align: center;
+        width: 33.3%;
+        float: left;
+       padding: 20px;
+    }
+    .baking_card3 img{
+        width: 100%;
+   
+    }
+    /* end bking */
+    /* start contant information */
+    .Contact{
+        /* background-color: aqua; */
+        width:100% ;
+        height: 70vh;
+        padding: 60px 0px;
+        float: left;
+    }
+    .Contact_map{
+        /* background-color: blue; */
+        display: inline-block;
+        width: 40%;
+      vertical-align: top;
+      padding-top: 0px;
+      height: 60vh;
+      padding-right: 0px;
+      padding-left: 30px;
+    }
+
+.contant_title{
+        /* background-color: yellow; */
+        display: inline-block;
+        width: 50%;
+        padding-left: 0px;
+        padding-top: 0px;
+    }   
+    .contant_title h3{
+        font-family: 'Alegreya', serif;
+        font-size: 40px;
+        color:black;
+    } 
+    .contant_title p{
+        font-family: 'Alegreya Sans', sans-serif;
+        font-size: 18px;
+        color: black;
+    }
+    .contant_title li{
+        list-style: none;
+        padding-bottom: 3px;
+    }
+    .contant_title li img{
+        width: 30px;
+    }
+    /* end map */
+    /* start final */
+    .cards{
+        /* background-color: aqua; */
+        width:100% ;
+        height: 62vh;
+        padding: 60px 0px;
+        float: left;
+    }
+    .card1{
+        /* background-color:coral; */
+        /* text-align: center; */
+        width: 25%;
+        float: left;
+        padding: 20px 0px 10px 0px;
+    }
+    .card1 h4{
+        font-family: 'Alegreya', serif;
+        font-size: 20px;
+        color:black;
+    }
+    /* .card1 p{
+        font-family: 'Alegreya Sans', sans-serif;
+        font-size: 18px;
+        color: black;
+    } */
+    .card2{  
+         /* background-color:coral; */
+        /* text-align: center; */
+        width: 25%;
+        float: left;
+        padding: 0px 0px 10px 0px;}
+
+        .card2 li{
+            list-style: none;
+           padding: 5px 5px 5px 0px;
+            padding-left: 0px;
+        }
+        .card2 h4
+        { padding-left: 30px;
+            font-family: 'Alegreya', serif;
+            font-size: 20px;
+            color:black;
+        }
+        .card2 p{
+            font-family: 'Alegreya Sans', sans-serif;
+            font-size: 15px;
+            color: black;
+        }
+        .card3{ 
+              /* background-color:coral; */
+            /* text-align: center; */
+            width: 25%;
+            float: left;
+            padding: 0px 0px 10px 0px;}
+    
+            .card3 li{
+                list-style: none;
+               padding: 5px 5px 5px 0px;
+                padding-left: 0px;
+            }
+            .card3 h4
+            { padding-left: 30px;
+                font-family: 'Alegreya', serif;
+                font-size: 20px;
+                color:black;
+            }
+            .card3 p{
+                font-family: 'Alegreya Sans', sans-serif;
+                font-size: 15px;
+                color: black;
+            }
+            .card4{ 
+                /* background-color:coral; */
+              /* text-align: center; */
+              width: 25%;
+              float: left;
+              padding: 0px 0px 10px 0px;}
+      
+              .card4 li{
+                  list-style: none;
+                 padding: 5px 5px 5px 0px;
+                  padding-left: 0px;
+              }
+              .card4 h4
+              { padding-left: 30px;
+                  font-family: 'Alegreya', serif;
+                  font-size: 20px;
+                  color:black;
+              }
+              .card4 p{
+                  font-family: 'Alegreya Sans', sans-serif;
+                  font-size: 15px;
+                  color: black;
+              }
+              .card4 li img{
+                  width: 30px;
+              }
+    /* end final */
+    /* start footer */
+    .final{
+        /* background-color:coral;  */
+         text-align: center;
+         padding: 25px;
+    }
+    .final .p{
+        font-family: 'Alegreya Sans', sans-serif;
+        font-size: 15px;
+        color: white;
+    }
+    .logo img{
+        width: 50px;
+        padding-bottom: 0px;
+    }
+          
+
+          
+ 
+ 
